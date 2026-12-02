@@ -1,0 +1,42 @@
+name: Bug report
+description: A step fails, or the game does not start or draw correctly
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never attach your keys, your game files or anything from the `private` folder.
+  - type: input
+    id: system
+    attributes:
+      label: Windows version, CPU, GPU, RAM
+      placeholder: "Windows 11 23H2, Ryzen 5 3600, RTX 3060, 16 GB"
+    validations:
+      required: true
+  - type: dropdown
+    id: step
+    attributes:
+      label: Where does it go wrong?
+      options:
+        - 1 Check tools
+        - 2 Set up
+        - 3 Import game
+        - 4 Recompile
+        - 5 Translate shaders
+        - 6 Build p5r.exe
+        - Play (game does not start)
+        - Play (wrong picture or sound)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Last lines of the app's log pane, or the first 60 lines of `private\p5r\last_run.log` for game problems.
+      render: text

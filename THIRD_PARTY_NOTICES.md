@@ -1,5 +1,17 @@
 # Third-party notices
 
+## Windows app (`winapp/`)
+
+The Windows app downloads these at run time into `private\third_party` or installs them from PyPI. They are **not**
+redistributed in this repository:
+
+- Vulkan-Headers (Khronos Group), Apache-2.0 OR MIT.
+- The Ryujinx shader translator source (Ryubing), MIT: the license text is reproduced below.
+- Python packages `capstone` (BSD), `lz4` (BSD-3-Clause), `zstandard` (BSD-3-Clause), `fonttools` (MIT).
+- Build tools installed with `winget`: Visual Studio Build Tools, CMake, Ninja, .NET SDK, under their own licenses.
+
+The Android project this repository builds on, and the licenses of what it includes, follow.
+
 The Android APK of this project includes, as native code, the following software:
 
 ## Ryujinx shader translator (Ryujinx.Graphics.Shader, Spv.Generator, Ryujinx.Common), from Ryubing

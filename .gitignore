@@ -1,0 +1,24 @@
+# Everything generated from your own game copy stays out of git
+/private/
+*.nsp
+*.xci
+*.keys
+*.exe
+*.obj
+*.pdb
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Backup written by the app when it changes the CPU baseline
+CMakeLists.txt.p5rstudio.bak
+
+# Editors and OS
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
